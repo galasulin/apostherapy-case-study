@@ -99,7 +99,7 @@
 | ----- | -------------- |
 | **נתונים מובנים** | ‏**JSON-LD של schema.org** שנכתב ביד: `MedicalClinic` ו-`LocalBusiness` (שם, טלפון, כתובות הסניפים, אזורי שירות), ‏`Organization`, ‏`Physician`, ‏`WebSite` (עם `SearchAction`), ‏`BreadcrumbList`, ‏`MedicalWebPage`, ובנוסף **`FAQPage` שנוצר אוטומטית** וקורא את האקורדיון בעמוד בזמן הרינדור. כך כל שאלה נפוצה, היום *ובעתיד*, מזינה את התוצאות העשירות של Google בלי תחזוקה |
 | **מטא ושפה** | **כותרות ותיאורים** לכל עמוד, ‏**canonical** שמפנה לעצמו, ‏**hreflang** (`he` ו-`x-default`), ‏**Open Graph** מלא ו-Twitter `summary_large_image`, והנחיות robots ‏`max-image-preview:large` ו-`max-snippet:-1` בכל עמוד |
-| **GEO / AIO** (חיפוש AI) | קובץ **`llms.txt`** מובנה למודלי שפה (סיכום השירותים, נקודות הוכחה, כל עמוד מפתח לפי קטגוריה), ו**רשימת היתרים מפורשת לסורקי AI** ב-`robots.txt` (GPTBot, ‏ClaudeBot, ‏PerplexityBot, ‏Google-Extended, ‏Applebot-Extended, ‏CCBot …), כדי שהמרפאה תוכל להופיע ב-**ChatGPT / Gemini / Perplexity** ובסקירות ה-AI של Google |
+| **GEO / AIO** (חיפוש AI) | קובץ **`llms.txt`** מובנה למודלי שפה (סיכום השירותים, נקודות הוכחה, כל עמוד מפתח לפי קטגוריה), ו**רשימת היתרים מפורשת לסורקי AI** ב-`robots.txt` (GPTBot, ‏PerplexityBot, ‏Google-Extended, ‏Applebot-Extended, ‏CCBot …), כדי שהמרפאה תוכל להופיע ב-**ChatGPT / Gemini / Perplexity** ובסקירות ה-AI של Google |
 | **אינדוקס וגילוי** | מפות אתר XML (אינדקס, עמודים ומטופלים), מאומתות ב-**Google Search Console** וגם ב-**Bing Webmaster Tools**. בדיקת SEO חיה לכל עמוד אישרה מטא-דאטה ייחודית וממוקדת במילות מפתח בכל האתר |
 | **אימות מייל** | ההגנה המלאה מפני התחזות, מוגדרת ב-DNS: **SPF + DKIM + DMARC** |
 
