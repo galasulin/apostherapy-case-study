@@ -2,7 +2,7 @@
 
 <h1 align="center">AposTherapy · Website Redesign &amp; Build</h1>
 
-<p align="center">A Hebrew RTL WordPress theme for a physiotherapy clinic network: server-rendered, WCAG 2.1 AA, email-first lead engine.</p>
+<p align="center">A Hebrew RTL WordPress theme for a multi-branch network of biomechanical gait treatment clinics: server-rendered, WCAG 2.1 AA, email-first lead engine.</p>
 
 <p align="center"><a href="README.md">🇬🇧 English</a> · <a href="README.he.md">🇮🇱 עברית</a></p>
 
@@ -68,7 +68,7 @@
 
 ## 🧭 What it is
 
-A ground-up redesign and rebuild of a physiotherapy clinic network's website. The previous site needed a consistent look, better search visibility and a reliable way to turn visitors into leads. The solution is an **independent WordPress theme** that installs *alongside* the existing site and reuses its custom post types, ACF fields, menus and form wiring, so it was previewed on the live domain and switched on with **zero data migration and zero downtime**. A single design-token layer drives every section, pages are server-rendered for SEO, and every lead path (quiz, forms, floating form) goes through one email-first pipeline before the CRM sync.
+A ground-up redesign and rebuild of the website of a multi-branch network of biomechanical gait treatment clinics. The previous site needed a consistent look, better search visibility and a reliable way to turn visitors into leads. The solution is an **independent WordPress theme** that installs *alongside* the existing site and reuses its custom post types, ACF fields, menus and form wiring, so it was previewed on the live domain and switched on with **zero data migration and zero downtime**. A single design-token layer drives every section, pages are server-rendered for SEO, and every lead path (quiz, forms, floating form) goes through one email-first pipeline before the CRM sync.
 
 ---
 
